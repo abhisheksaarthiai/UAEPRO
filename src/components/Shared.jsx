@@ -315,10 +315,10 @@ export function Footer({ setPage }) {
   return (
     <footer style={{ background: '#0f172a', color: '#cbd5e1', borderTop: '1px solid rgba(255,255,255,.08)' }}>
       <div className="max-w-[1180px] mx-auto px-4 sm:px-6 py-10 sm:py-14">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 lg:flex lg:justify-between lg:items-start lg:gap-10">
           {/* Brand Column */}
-          <div>
-            <button type="button" onClick={() => go('home')} className="flex items-center gap-2.5 bg-transparent border-0 p-0 cursor-pointer mb-3.5" style={{ fontFamily: 'Manrope, sans-serif', fontWeight: 900, fontSize: '1.2rem', color: '#fff' }}>
+          <div className="lg:max-w-[270px]">
+            <button type="button" onClick={() => go('home')} className="h-8 flex items-center gap-2.5 bg-transparent border-0 p-0 cursor-pointer mb-4" style={{ fontFamily: 'Manrope, sans-serif', fontWeight: 900, fontSize: '1.15rem', color: '#fff' }}>
               <img src="/favicon.svg" alt="UAEPros logo" width="32" height="32" className="w-8 h-8 rounded-[8px]" />
               UAEPROS
             </button>
@@ -334,7 +334,7 @@ export function Footer({ setPage }) {
 
           {/* Platform */}
           <div>
-            <div className="font-bold text-sm text-white mb-3.5" style={{ fontFamily: 'Manrope, sans-serif' }}>Platform</div>
+            <div className="h-8 flex items-center font-bold text-sm text-white mb-4" style={{ fontFamily: 'Manrope, sans-serif' }}>Platform</div>
             <div className="flex flex-col items-start gap-2.5">
               {[
                 { label: 'Home', p: 'home' },
@@ -352,7 +352,7 @@ export function Footer({ setPage }) {
 
           {/* Resources */}
           <div>
-            <div className="font-bold text-sm text-white mb-3.5" style={{ fontFamily: 'Manrope, sans-serif' }}>Resources</div>
+            <div className="h-8 flex items-center font-bold text-sm text-white mb-4" style={{ fontFamily: 'Manrope, sans-serif' }}>Resources</div>
             <div className="flex flex-col items-start gap-2.5">
               {[
                 { label: 'Blog & Guides', p: 'blog' },
@@ -368,8 +368,8 @@ export function Footer({ setPage }) {
           </div>
 
           {/* UAE Entities & Legal */}
-          <div>
-            <div className="font-bold text-sm text-white mb-3.5" style={{ fontFamily: 'Manrope, sans-serif' }}>Supported Entities</div>
+          <div className="lg:max-w-[240px]">
+            <div className="h-8 flex items-center font-bold text-sm text-white mb-4" style={{ fontFamily: 'Manrope, sans-serif' }}>Supported Entities</div>
             <p className="text-xs sm:text-[0.83rem] text-slate-300 leading-relaxed mb-4">
               MOHRE, ICA, GDRFA, DED, ADGM, DIFC, CBUAE, JAFZA, DAFZA, SAIF Zone and Dubai South.
             </p>
