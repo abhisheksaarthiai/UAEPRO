@@ -1,7 +1,7 @@
-# UAEPros Website — React Source Code
+# UAEPros Website - React Source Code
 
 ## Stack
-- React 18 + React Router 6
+- React 18
 - Vite 5
 - Tailwind CSS 3
 - Google Fonts: Inter + Manrope
@@ -20,33 +20,22 @@ npm run build
 
 ## Project Structure
 
-```
+```text
+public/
+  favicon.svg     - Brand mark favicon
+  robots.txt      - Search engine crawl rules
+  sitemap.xml     - Sitemap URLs
 src/
-  App.jsx         — All pages, components and routing
-  index.css       — Design system, animations, global styles
-  main.jsx        — Entry point
-index.html        — HTML shell with meta/SEO tags
+  App.jsx         - Core pages, routing, and dynamic SEO metadata
+  index.css       - Design system, animations, and responsive utilities
+  main.jsx        - Entry point
+  components/
+    Icons.jsx     - Reusable SVG icon set
+    Shared.jsx    - Nav, PageHero, CTABox, Footer, and scroll reveal hook
+  pages/
+    ExtraPages.jsx - Features, Solutions, Blog, and Free Tools pages
+index.html        - HTML shell with SEO, Open Graph, and JSON-LD tags
 ```
-
-## Notes
-
-The complete UAEPros website is delivered as a single-file HTML artifact. 
-The React codebase includes:
-- Full Home page (hero, stat row, who-cards, entities, FAQ, CTA)
-- Full Pricing page (3-tier plans)
-- Full About page
-- Full Contact + Demo pages
-- Privacy Policy + Terms of Service
-- Shared Nav with topbar, mobile tray, dropdowns
-- Shared MiniFooter
-- Scroll reveal animations
-- FAQ accordion
-- Form submit state
-- Page routing (useState-based SPA)
-
-Pages with heavy tab content (Features, Solutions, Blog, Free Tools, Case Study)
-are stubbed to redirect — extend them by moving their content from the HTML 
-artifact into dedicated page components in this codebase.
 
 ## Domain
 https://uaepros.com
